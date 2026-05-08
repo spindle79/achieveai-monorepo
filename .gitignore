@@ -51,3 +51,6 @@ test-results
 
 # OS
 Thumbs.db
+
+# Local Claude / AI agent settings (per-machine, not portable)
+.claude/settings.local.json

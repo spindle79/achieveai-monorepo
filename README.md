@@ -2,6 +2,29 @@
 
 A production-ready TypeScript monorepo foundation built with the latest technologies (January 2026).
 
+> **At a glance** — A Turborepo-powered Next.js 16 + tRPC 11 + React 19 starter with end-to-end type safety, an opinionated testing setup, and an **AI-first developer workflow** baked in (`.skills/` commands, `.ai/` context, and a library of integration templates for the services you'll actually want next: Auth.js, Supabase, Stripe, Sentry, Inngest, BullMQ, and more).
+>
+> **What this repo demonstrates**
+>
+> - **Modern monorepo architecture** — Turborepo + pnpm workspaces, shared `@achieveai/*` packages for UI, API, types, utils, and config
+> - **End-to-end type safety** — tRPC 11 with Zod validation across server and client, no codegen step
+> - **AI-assisted development as a first-class concern** — slash-command skills (`/add-component`, `/add-api`, `/add-feature`) backed by detailed workflow guides, so AI agents and humans follow the same patterns
+> - **Integration templates that survive contact with reality** — versioned, tested integration recipes for 20+ third-party services, structured so the patterns hold up as those services evolve
+> - **Quality-first DX** — Husky + commitlint + lint-staged, Vitest + Playwright + RTL, Tailwind 4 with shared configs
+>
+> **Quickstart**
+>
+> ```bash
+> pnpm install
+> pnpm dev          # Turbopack dev server
+> pnpm test         # Vitest across the monorepo
+> pnpm build        # Turborepo cache-aware build
+> ```
+>
+> Full setup, package overview, ADRs, and the AI workflow are documented below.
+
+---
+
 ## Tech Stack
 
 ### Core Technologies (Latest Versions)
@@ -281,7 +304,7 @@ GitHub Actions workflow runs on every PR:
 
 ## License
 
-Private - All rights reserved
+[MIT](LICENSE) © Adam Harris
 
 ## Resources
 

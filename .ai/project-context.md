@@ -83,8 +83,20 @@ All internal packages use the `@achieveai/*` namespace:
 
 ## Adding New Features
 
+### Monorepo Workflows
+
 Refer to the workflow guides in `.ai/workflows/` for specific instructions on:
 - Adding new API endpoints
 - Creating new components
 - Adding new pages
 - Writing tests
+
+### Feature Integration Templates
+
+The `.ai/templates/` directory contains tested patterns for adding common features like:
+- Authentication providers (Google, GitHub, etc.)
+- Database integrations (Supabase, Prisma, etc.)
+- Queue systems (BullMQ, pg-boss, etc.)
+- Third-party services
+
+**Important:** Templates are point-in-time snapshots. Always verify package versions and check official documentation before implementing.
